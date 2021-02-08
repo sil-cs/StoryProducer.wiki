@@ -1,10 +1,3 @@
-# Welcome to the StoryProducer wiki!
+Welcome to the official documentation wikis of Story Producer, the free and open source Bible story translation app! Story Producer enables users to...
 
-
-* learn Phase
-* Translate + Revise
-* Community Work
-* Accuracy Check
-* Voice Studio1
-* Finalize
-* Share
+These pages give a technical overview of the app.
