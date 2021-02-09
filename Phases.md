@@ -1,8 +1,8 @@
-Core phases in the current version of SP:
-* LEARN
-* DRAFT
-* COMMUNITY_CHECK
-* CONSULTANT_CHECK
-* DRAMATIZATION
-* CREATE
-* SHARE
+### Core phases in the current version of SP
+* Learn 
+* Translate + Revise
+* Community Work
+* Accuracy Check
+* Voice Studio 
+* Finalize
+* Share
