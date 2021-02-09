@@ -1,0 +1,8 @@
+Core phases in the current version of SP:
+* LEARN
+* DRAFT
+* COMMUNITY_CHECK
+* CONSULTANT_CHECK
+* DRAMATIZATION
+* CREATE
+* SHARE
