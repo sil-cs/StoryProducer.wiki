@@ -3,9 +3,9 @@ Film producer was initially created in 2019 as a separate application to Story P
 ## Abstraction
 The integration of Film Producer into Story Producer centralized around the abstraction layer that distinguished Story templates and Film templates. This is the key element that makes the distinction work.
 
-<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/AbstractionBasic.png" alt="Abstraction Example" width="500"/>
-<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/AbstractionClasses.png" alt="Abstraction Example" width="500"/>
-<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/AbstractionExample.png" alt="Abstraction Example" width="500"/>
+<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/AbstractionBasic.png" alt="Abstraction Example" width="40%"/>
+<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/AbstractionClasses.png" alt="Abstraction Example" width="40%"/>
+<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/AbstractionExample.png" alt="Abstraction Example" width="90%"/>
 
 ## Review + Adjust
 Film Producer also introduced a new phase called "Review + Adjust". This phase allows the user to move the audio file to the correct position correlating to the video. This wasn't needed before because it was previously just a image with a Ken Burns effect. However, now it is important that the audio lines up with the video. This allows the user to position the audio file exactly where it needs to go.
