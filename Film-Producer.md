@@ -10,5 +10,8 @@ The integration of Film Producer into Story Producer centralized around the abst
 ## Review + Adjust
 Film Producer also introduced a new phase called "Review + Adjust". This phase allows the user to move the audio file to the correct position correlating to the video. This wasn't needed before because it was previously just a image with a Ken Burns effect. However, now it is important that the audio lines up with the video. This allows the user to position the audio file exactly where it needs to go.
 
+<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/ReviewAdjust.gif" alt="Review And Adjust Example" width="300"/>
+
+
 ## Video Creation (Exporting)
 The key to video creation is FFmpeg. `VideoUtility.kt` controls all of the methods for exporting the video including speed, resolution, and much more. The `Producer.kt` abstraction controls the differences between Slide and Video exporting.
