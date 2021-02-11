@@ -13,8 +13,8 @@ Phases in SP are split up into local (the core phases) and remote (implemented v
 * Learn 
 * Translate + Revise
 * Community Work
-*** Whole Story ?**
-*** BackT ?**
+* ** Whole Story ?**
+* ** BackT ?**
 * Accuracy Check
 * Voice Studio 
 * Finalize
