@@ -15,7 +15,7 @@ Phases in SP are split up into local (the core phases) and remote (implemented v
 * Community Work
 * Whole Story (new)
 * BackT (new)
-* Accuracy Check
+* Remote Check (new)
 * Voice Studio 
 * Finalize
 * Share
