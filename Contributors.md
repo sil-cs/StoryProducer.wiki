@@ -21,7 +21,7 @@ Robin Rempel, SIL
 * Ann Costantino
 * Brendon Burns
 * _Guided by Dr. Seth Hamman_
-### SP v2.3
+### SP v2.3 (Cedarville University)
 * John Lambert
 * _Guided by Dr. Seth Hamman_
 ### Remote Oral Consultant Checker v2.0, SP v2.4 and testing frameworks (Cedarville University)
@@ -33,6 +33,7 @@ Robin Rempel, SIL
 * Nathan Herr
 * _Guided by Dr. David Gallagher_
 ### FP v0.1 (Cedarville University)
+* _Guided by Dr. Seth Hamman_
 ### SP v3.0 (Cedarville University)
 * Jake Allinson
 * Nathan O'Neel
