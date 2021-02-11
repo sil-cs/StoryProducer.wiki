@@ -14,16 +14,16 @@ Robin Rempel, SIL
 * Andrew Lockridge
 * Michael Baxter
 * Abigail Riffle
-(Guided by Dr. Seth Hamman)
+* _Guided by Dr. Seth Hamman_
 ### Remote Oral Consultant Checker v1.0, SP v1.4 and v2.0 (Cedarville University)
 * Blake Lasky
 * Daniel Weaver
 * Ann Costantino
 * Brendon Burns
-(Guided by Dr. Seth Hamman)
+* _Guided by Dr. Seth Hamman_
 ### SP v2.3
-John Lambert
-(Guided by Dr. Seth Hamman)
+* John Lambert
+* _Guided by Dr. Seth Hamman_
 ### Remote Oral Consultant Checker v2.0, SP v2.4 and testing frameworks (Cedarville University)
 * Aaron Cannon
 * Justin Stallard
@@ -31,9 +31,10 @@ John Lambert
 * Ben Ratkey
 * Lindsey Carroll
 * Nathan Herr
+* _Guided by Dr. David Gallagher_
 ### FP v0.1 (Cedarville University)
 ### SP v3.0 (Cedarville University)
 * Jake Allinson
 * Nathan O'Neel
 * Claire Cuddington
-(Guided by Eric Knoerr)
+* _Guided by Eric Knoerr_
