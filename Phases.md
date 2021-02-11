@@ -1,5 +1,7 @@
 Phases in SP are split up into local (the core phases) and remote (implemented via the ROCC)
 
+See `Phase.kt` in the Models directory for the full implementation of the Phase class
+
 ### Local phases
 * Learn 
 * Translate + Revise
