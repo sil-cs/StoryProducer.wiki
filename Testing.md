@@ -25,7 +25,8 @@ The Espresso tests make a couple of assumptions about the state of the emulator/
 ### Android Studio (Recommended)
 1. Navigate to the 'org.sil.storyproducer.androidtest.happypath' directory in the file picker and right click.
 2. Click on "Debug XXX"
-# **ADD PHOTO**
+<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/Testing/AndroidRunTests.png" alt="Review And Adjust Example" width="300"/>
+
 **This will start running all the tests!**
 
 ### Android Studio Test Configurations
@@ -33,12 +34,14 @@ Story Producer has a few different testing methods (ex: videos, photos, bloom). 
 
 In Android Studio this is fairly simple.
 1. Click on the build configurations in the header and click "Edit Configurations"
-# **ADD PHOTO**
+<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/Testing/EditConfiguration.png" alt="Review And Adjust Example" width="300"/>
+
 2. Select or create a new "Android Instrumented Test"
 3. Ensure that the "Test" is set to "All in Package"
 4. Ensure the Package is set to 'org.sil.storyproducer.androidtest.happypath'
 5. Click on the "Instrumentation arguments" button.
-# **ADD PHOTO**
+<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/Testing/AddingAnnotation.png" alt="Review And Adjust Example" width="300"/>
+
 6. Add a new entry:
 >Name='annotation'
 >Value='org.sil.storyproducer.androidtest.happypath.base.annotation.PhotoTest' OR 'org.sil.storyproducer.androidtest.happypath.base.annotation.VideoTest' OR 'org.sil.storyproducer.androidtest.happypath.base.annotation.BloomTest' OR etc.
