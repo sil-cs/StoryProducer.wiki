@@ -1,5 +1,3 @@
-# Espresso
-
 **Before attempting to run the espresso tests, ensure the device is setup correctly and is able to successfully run the Story Producer application.**
 
 ## Device Setup
