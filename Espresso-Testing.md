@@ -22,7 +22,7 @@ The Espresso tests make a couple of assumptions about the state of the emulator/
 
 ### Android Studio (Recommended)
 1. Navigate to the 'org.sil.storyproducer.androidtest.happypath' directory in the file picker and right click.
-2. Click on "Debug XXX"
+2. Click on "Debug XXX" or "Run XXX"
 <img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/Testing/AndroidRunTests.png" alt="Review And Adjust Example" width="300"/>
 
 **This will start running all the tests!**
