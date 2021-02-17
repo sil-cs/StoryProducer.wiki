@@ -23,7 +23,7 @@ The Espresso tests make a couple of assumptions about the state of the emulator/
 ### Android Studio (Recommended)
 1. Navigate to the 'org.sil.storyproducer.androidtest.happypath' directory in the file picker and right click.
 2. Click on "Debug XXX" or "Run XXX"
-<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/Testing/AndroidRunTests.png" alt="Review And Adjust Example" width="300"/>
+<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/Testing/AndroidRunTests.png" alt="How to run the android tests" width="300"/>
 
 **This will start running all the tests!**
 
@@ -32,13 +32,13 @@ Story Producer has a few different testing methods (ex: videos, photos, bloom). 
 
 In Android Studio this is fairly simple.
 1. Click on the build configurations in the header and click "Edit Configurations"
-<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/Testing/EditConfiguration.png" alt="Review And Adjust Example" width="300"/>
+<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/Testing/EditConfiguration.png" alt="How to edit configuration" width="300"/>
 
 2. Select or create a new "Android Instrumented Test"
 3. Ensure that the "Test" is set to "All in Package"
 4. Ensure the Package is set to 'org.sil.storyproducer.androidtest.happypath'
 5. Click on the "Instrumentation arguments" button.
-<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/Testing/AddingAnnotation.png" alt="Review And Adjust Example" width="300"/>
+<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/Testing/AddingAnnotation.png" alt="How to add the annotation" width="300"/>
 
 6. Add a new entry:
 >Name='annotation'
@@ -48,3 +48,5 @@ In Android Studio this is fairly simple.
 ## Structure
 **This section will talk about the current structure of the testing to provide aid in creating new tests and maintaining current ones.**
 So far, all Espresso tests have been manually written. This has allowed more flexibility since we can reuse sections of code. As of the Film Producer branch, the Espresso testing structure was re-written with a level of abstraction (similar to the abstraction needed to implement Film Producer). This abstraction for the testing allows the tests to be run multiple times for Photos, Videos, and .Bloom templates. Without the abstraction we would have to maintain separate testings for each type. This instead allows tests to be written one time and then specified to be run on the Photo, Video, etc. test.
+
+<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/Testing/TestingDiagram.png" alt="Testing Diagram outlining the structure" width="600"/>
