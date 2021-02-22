@@ -4,6 +4,7 @@ See `Phase.kt` in the Models directory for the full implementation of the Phase 
 
 |                    | Story/Bloom | Film | Remote |
 |--------------------|-------------|------|--------|
+|:---                |:----:       |:----:|:---:   |
 | Learn              | x           | x    | x      |
 | Translate + Revise | x           | x    | x      |
 | Community Work     | x           | x    | x      |
