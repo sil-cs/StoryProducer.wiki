@@ -3,7 +3,7 @@ Phases in SP are split up into local (the core phases) and remote (implemented v
 See `Phase.kt` in the Models directory for the full implementation of the Phase class
 
 | Story Templates | Film Templates |
-| -----------     | ----------- |
+| test    |  test |
 | Header          | Title       |
 | Paragraph       | Text        |
 
