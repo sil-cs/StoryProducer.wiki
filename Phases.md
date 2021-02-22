@@ -13,6 +13,8 @@ See `Phase.kt` in the Models directory for the full implementation of the Phase 
 | Voice Studio       | x           | x    | x      |
 | Finalize           | x           | x    | x      |
 | Share              | x           | x    | x      |
+|--------------------|-------------|------|--------|
+
 *remote phases are implemented via the ROCC
 
 ### Local phases
