@@ -7,6 +7,9 @@ See `Phase.kt` in the Models directory for the full implementation of the Phase 
 | Learn              | x           | x    | x      |
 | Translate + Revise | x           | x    | x      |
 | Community Work     | x           | x    | x      |
+| Whole Story        |             |      | x      |
+| Back Translation   |             |      | x      |
+| Remote Check       |             |      | x      |
 | Accuracy Check     | x           | x    | x      |
 | Voice Studio       | x           | x    | x      |
 | Finalize           | x           | x    | x      |
