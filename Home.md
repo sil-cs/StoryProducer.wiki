@@ -1,5 +1,5 @@
-Welcome to the official documentation wikis of Story Producer, the free and open source Bible story translation app! Story Producer enables users to...
+Welcome to the official developer wikis for Story Producer (SP), the free and open source Bible story translation app!
 
-[getting started](https://github.com/sil-cs/StoryProducer/wiki/Getting-Started) page
+SP is an Android app which enables users to translate Bible stories into their native language throughout iteration. Using oral, audio, and visual aids, users can publish stories early and short to enable the learning of the Scriptures.
 
-These pages give a technical overview of the app.
+These wikis exists to equip **developers** to get started on contributing to SP. These pages give a technical overview of the app, including the phases used, architecture, and testing. Use the [getting started](https://github.com/sil-cs/StoryProducer/wiki/Getting-Started) page as an intro.
