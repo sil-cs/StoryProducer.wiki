@@ -1,7 +1,5 @@
 See `Phase.kt` in the Models directory for the full implementation of the Phase class
 
-### All Phases
-
 |                    | Image | Film | Remote |
 |:-------------------|:-----------:|:----:|:------:|
 | [Learn](#learn)                           | x           | x    | x      |
