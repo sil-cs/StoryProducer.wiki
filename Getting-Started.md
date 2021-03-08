@@ -1,1 +1,28 @@
-How to install the project locally -Jake
+## Setting-Up a Development Environment
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
