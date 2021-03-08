@@ -1,1 +1,1 @@
-© Copyright 2014-2021 Story Producer, a product of SIL International
+© Copyright 2014-2021 Story Producer, a product of SIL International and Cedarville University
