@@ -43,6 +43,7 @@
 ### Bloom Templates
 
 ## Word Links
+Word Links (WL), implemented in the 3.0.4 version of SP, is a feature which enables users to see more information about a key word from Scripture. From the [Translate + Revise](https://github.com/sil-cs/StoryProducer/wiki/Phases#translate--revise) phase,
 
 ## ROCC
 
