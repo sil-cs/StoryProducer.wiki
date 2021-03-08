@@ -26,25 +26,25 @@
 └── ... (Image Files, Video Files, Text Files, etc.)
 ```
 
-## Image Story
+### Image Story
 > An **image story** is a [Story](#Story) that is strictly composed of images. These images which can be any combination of photos, graphics, etc, are eventually turned into a slideshow overlaying the audio (generated from the [phases](#Phase)). The image story uses a [Ken Burns Effect](https://en.wikipedia.org/wiki/Ken_Burns_effect) to make the image appear to be moving. There are two formats for creating an image story: [XML Templates](#XML-Templates) and [Bloom Templates](#Bloom-Templates). 
 
-## Film Story
+### Film Story
 > A **film story** is a [Story](#Story) that is strictly composed of video segments. It may appear that StoryProducer also uses images inside of a film story for things like credits, however, this is not true. These images are turned into videos as well during the video creation step. **Film stories** only allows the [XML Templates](#XML-Templates) format.
 
 ## Slide
 
 ## Phase
 
-## XML Templates
+## Templates
 
-## Bloom Templates
+### XML Templates
 
-## Flim Parser
+### Bloom Templates
 
 ## Word Links
 
 ## ROCC
 
-## LWC - No LWC
+## LWC / No LWC
 LWC = Language of Wider Communication. (Another non-acronym term for this is "Gateway Language".) LWC may or may not be utilized in an animation or live action film as part of the graphics (e.g. Bible project explainer videos; Tetelestai teaching films)
