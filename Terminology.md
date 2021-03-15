@@ -42,13 +42,13 @@
 > **Templates** are synonymous with [stories](#Story). **Templates** may more commonly refer to the project structure of a [story](#Story) as well. There are two main types of **templates** [XML Templates](#XML-Templates) and [Bloom Templates](#Bloom-Templates).
 
 ### XML Templates
-> XML Templates can be an [image story](#image-story) or [film story](#film-story). These templates use an XML file which holds information about the (slides)[#Slide] and their audio and image filenames and specs. This is accomplished using Microsoft's Photo Story (MSPhotoStoryProject in XML).
+> **XML Templates** can be an [image story](#image-story) or [film story](#film-story). These templates use an XML file which holds information about the [slides](#slide) and their audio and image filenames and specs. This is accomplished using Microsoft's Photo Story (MSPhotoStoryProject in the XML).
 
 ### BLOOM Templates
-> **BLOOM Templates** can solely be an [image story](#Image Story). [BLOOM](https://bloomlibrary.org) is a file type created by SIL, especially a compressed directory.
+> **BLOOM Templates** can solely be an [image story](#image-story). [BLOOM](https://bloomlibrary.org) is a file type created by SIL, essentially a compressed directory.
 
 ## Word Links
-> **Word Links** (WL), integrated into the 3.0.5 version of SP, is a feature which enables users to see more information about a word from Scripture. From the [Translate + Revise](https://github.com/sil-cs/StoryProducer/wiki/Phases#translate--revise) phase, **Word Links** are read in from a CSV file and mapped onto words, making each clickable. When clicked, a screen pops up showing 
+> **Word Links** (WL), integrated into the 3.0.5 version of SP, is a feature which provides convenient access to key terms across all the stories by building a database of local language renderings. From the [Translate + Revise](https://github.com/sil-cs/StoryProducer/wiki/Phases#translate--revise) phase, **Word Links** are read in from a CSV file and mapped onto words, making each clickable. When clicked, a screen pops up showing the word with its meaning notes/definitions, related terms, and other language examples, with the option to record translations and playback other recordings.
 
 ## ROCC
 
