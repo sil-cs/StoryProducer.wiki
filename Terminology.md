@@ -42,11 +42,13 @@
 > **Templates** are synonymous with [stories](#Story). **Templates** may more commonly refer to the project structure of a [story](#Story) as well. There are two main types of **templates** [XML Templates](#XML-Templates) and [Bloom Templates](#Bloom-Templates).
 
 ### XML Templates
+> XML Templates can be an [image story](#Image Story) or [film story](#Film Story).
 
-### Bloom Templates
+### BLOOM Templates
+> BLOOM Templates can solely be an [image story](#Image Story).
 
 ## Word Links
-> **Word Links** (WL), implemented in the 3.0.4 version of SP, is a feature which enables users to see more information about a key word from Scripture. From the [Translate + Revise](https://github.com/sil-cs/StoryProducer/wiki/Phases#translate--revise) phase,
+> **Word Links** (WL), integrated into the 3.0.5 version of SP, is a feature which enables users to see more information about a word from Scripture. From the [Translate + Revise](https://github.com/sil-cs/StoryProducer/wiki/Phases#translate--revise) phase, **Word Links** are read in from a CSV file and mapped onto words, making each clickable. When clicked, a screen pops up which shows 
 
 ## ROCC
 
