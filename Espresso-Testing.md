@@ -4,6 +4,8 @@
 **This is required to make the tests successfully pass.**
 > **Why is this necessary?** The Espresso tests rely on the presence of the "Lost Coin" and other story templates as a sample with which to exercise the features of the app. The Espresso Tests also require the workspace to have been set up, but Espresso is not capable interacting with the operating system's file picker, so the WorkspaceSetter class uses UIAutomator to select the workspace.
 
+To ensure the tests run faster and more smoothly it is best to disable all animations (by setting them to 0.0) on the device. A tutorial on how to modify the developer options is found in this [YouTube link](https://www.youtube.com/watch?v=SGUQcauT1Hg).
+
 The Espresso tests make a couple of assumptions about the state of the emulator/device that they run on. In order for the tests to pass, you must do the following:
 1. Create a directory on the phone to act as the Story Producer workspace. The path needs to match the "pathToWorkspaceDirectory" constant defined in `app\src\androidTest\java\org\sil\storyproducer\androidtest\utilities\Constants.kt`
 2. Create a directory on the phone to store resource files that the Espresso tests use. The path needs to match the "pathToEspressoResourceDirectory" value defined in `app\src\androidTest\java\org\sil\storyproducer\androidtest\utilities\Constants.kt`
