@@ -17,23 +17,29 @@ See `Phase.kt` in the Models directory for the full implementation of the Phase 
 *remote phases are implemented via the ROCC
 
 ## Learn
-**Short Summary:** The Learn phase is so that the end user can watch the story all the way through.
+**Short Summary:** The Learn phase is so that the end user can watch the [[story|Terminology#Story]] all the way through.
 
-**Purpose:** The purpose of the LEARN phase is to learn well and integrate the story into your mind and begin thinking about how to tell the major points of the story in your language. Part of learning the story well (to integrate it) is to record the story all in one go in the local language. A summary of the story is fine. You do not need to remember all the details.  Hopefully you will capture some natural discourse markers or story connectors.
+**Who it is meant for:** One to three translators will control or hold the phone and do the work for this phase.  At least one of the translators needs to know the source language. This same translator(s) will also do the [Translate + Revise](#Translate--Revise) phase and be available for any revision work recommended from those who do the [Community Work](#Community-Work) and [Accuracy Check](#Accuracy-Check) phases.
+
+**Purpose:** The purpose of the Learn phase is to learn well and integrate the [[story|Terminology#Story]] into your mind and begin thinking about how to tell the major points of the [[story|Terminology#Story]] in your language. Part of learning the [[story|Terminology#Story]] well (to integrate it) is to record the [[story|Terminology#Story]] all in one go in the local language. A summary of the [[story|Terminology#Story]] is fine. You do not need to remember all the details. Hopefully you will capture some natural discourse markers or [[story|Terminology#Story]] connectors.
 
 **Preview:**
 
 ## Translate + Revise
-**Short Summary:** The Translate + Revise phase allows the end user to create a rough translation of the story slide by slide.
+**Short Summary:** The Translate + Revise phase allows the end user to create a rough translation of the [[story|Terminology#Story]] [[slide|Terminology#Slide]] by [[slide|Terminology#Slide]].
 
-**Purpose:** The purpose of the Translate + Revise phase is to **orally translate drafts of the story in smaller chunks**, slide by slide. This is also the place to learn and decide how to **render difficult words and names**. Also, **revisions** to the translation draft will be recorded here during and after the checks.
+**Who it is meant for:** One to three translators will control or hold the phone and do the work for this phase, the same one(s) who did the [Learn](#learn) phase. At least one of the translators needs to know the source language. This same translator will also be available for any revision work recommended from the [Community Work](#Community-Work) and [Accuracy Check](#Accuracy-Check) phases.
+
+**Purpose:** The purpose of the [Translate + Revise](#Translate--Revise) phase is to **orally translate drafts of the [[story|Terminology#Story]] in smaller chunks**, [[slide|Terminology#Slide]] by [[slide|Terminology#Slide]]. This is also the place to learn and decide how to **render difficult words and names**. Also, **revisions** to the translation draft will be recorded here during and after the checks.
 
 **Preview:**
 
 ## Community Work
-**Short Summary:** The Community Work phase is for the consultant to add comments on the translation so that the translator can revise the draft made in the Translate + Revise phase.
+**Short Summary:** The Community Work phase is for the consultant to add comments on the translation so that the translator can revise the draft made in the [Translate + Revise](#Translate--Revise) phase.
 
-**Purpose:**
+**Who it is meant for:** **Several language speakers who do not know the [[story|Terminology#Story]]** and who were not involved with the translation drafting will (hold and) view the phone and do the community check and activities. 
+
+**Purpose:** The purpose of the Community Work phase is to check that the story translation draft is very **meaningful** and expressed in the language in a way that is **natural** and **clear**.
 
 **Preview:**
 
@@ -41,33 +47,41 @@ See `Phase.kt` in the Models directory for the full implementation of the Phase 
 ## Back Translation
 ## Remote Check
 ## Accuracy Check
-**Short Summary:** The purpose of the accuracy check phase is to check and **approve** that the story translation draft is **accurate and meaningful**.
+**Short Summary:** The purpose of the accuracy check phase is to check and **approve** that the [[story|Terminology#Story]] translation draft is **accurate and meaningful**.
+
+**Who it is meant for:** A local **consultant or accuracy checker** will hold the phone and facilitate the accuracy check.  The accuracy checker may request to have **one or more previously uninvolved local language speakers (ULSs)** to assist with back translations and answering comprehension and inference questions. One of the original story **translators** should also be available to make any necessary revisions.
 
 **Preview:**
 
 ## Voice Studio
-**Short Summary:** The Voice Studio phase is to allow another translation for the story that is more refined, this typically entails using voices and adding additional sounds.
+**Short Summary:** The Voice Studio phase is to allow another translation for the [[story|Terminology#Story]] that is more refined, this typically entails using voices and adding additional sounds.
 
-**Purpose:** The purpose of the Voice Studio phase is to **dramatically re-record the approved translation** with better audio quality and more expressive voices. If desired, use multiple voices for the different characters and add sound effects in the background while re-recording the story.
+**Purpose:** The purpose of the Voice Studio phase is to **dramatically re-record the approved translation** with better audio quality and more expressive voices. If desired, use multiple voices for the different characters and add sound effects in the background while re-recording the [[story|Terminology#Story]].
+
+**Who it is meant for:** **Anybody** who speaks the language well and has a good voice can be involved in this phase. Probably the **phone manager** will want to organize and facilitate the people doing the dramatized recording for this phase.
 
 **Preview:**
 
 ## Review + Adjust
-**Short Summary:** The Review + Adjust phase allows the user to move the position of the audio clip compared to the video.
+**Short Summary:** The Review + Adjust phase allows the user to move the position of the audio clip compared to the [[video|Terminology#Video]].
 
 **Purpose:**
 
 **Preview:**
 
 ## Finalize
-**Short Summary:** The Finalize phase is for video creation of the edited story.
+**Short Summary:** The Finalize phase is for [[video|Terminology#Video]] creation of the edited [[story|Terminology#Story]].
 
-**Purpose:** The purpose of the Finalize phase is to insert names to **complete the local credits slide, make final decisions about the new videos that will be created, and to create videos** for the various audiences with whom you will share the videos.
+**Who it is meant for:** The **primary translator** or phone manager along with anybody else interested in [[video|Terminology#Video]] production.
+
+**Purpose:** The purpose of the Finalize phase is to insert names to **complete the local credits [[slide|Terminology#Slide]], make final decisions about the new [[videos|Terminology#Video]] that will be created, and to create [[videos|Terminology#Video]]** for the various audiences with whom you will share the [[videos|Terminology#Video]].
 
 **Preview:**
 ## Share
-**Short Summary:** The Share phase allows the user to play and share the video from the Story Producer application.
+**Short Summary:** The Share phase allows the user to play and share the [[video|Terminology#Video]] from the Story Producer application.
 
-**Purpose:** The purpose of the Share phase is to **view** and **distribute** the videos to others in your language community, whether they are nearby or far away, whether via offline or online means.
+**Who it is meant for:** The **primary translator** or phone owner along with anybody else interested in distributing the [[videos|Terminology#Video]].
+
+**Purpose:** The purpose of the Share phase is to **view** and **distribute** the [[videos|Terminology#Video]] to others in your language community, whether they are nearby or far away, whether via offline or online means.
 
 **Preview:**
