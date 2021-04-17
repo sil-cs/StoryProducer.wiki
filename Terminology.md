@@ -57,3 +57,9 @@
 
 ## LWC / No LWC
 LWC = Language of Wider Communication. (Another non-acronym term for this is "Gateway Language".) LWC may or may not be utilized in an animation or live action film as part of the graphics (e.g. Bible project explainer videos; Tetelestai teaching films)
+
+## Translator
+
+## Local Consultant
+
+## Accuracy Checker
