@@ -24,6 +24,9 @@ See `Phase.kt` in the Models directory for the full implementation of the Phase 
 **Purpose:** The purpose of the Learn phase is to learn well and integrate the [[story|Terminology#Story]] into your mind and begin thinking about how to tell the major points of the [[story|Terminology#Story]] in your language. Part of learning the [[story|Terminology#Story]] well (to integrate it) is to record the [[story|Terminology#Story]] all in one go in the local language. A summary of the [[story|Terminology#Story]] is fine. You do not need to remember all the details. Hopefully you will capture some natural discourse markers or [[story|Terminology#Story]] connectors.
 
 **Preview:**
+<p align="center">
+<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/Phases/Learn.gif?raw=true" alt="Learn Phase" width="300"/>
+</p>
 
 ## Translate + Revise
 **Short Summary:** The Translate + Revise phase allows the end user to create a rough translation of the [[story|Terminology#Story]] [[slide|Terminology#Slide]] by [[slide|Terminology#Slide]].
@@ -33,6 +36,9 @@ See `Phase.kt` in the Models directory for the full implementation of the Phase 
 **Purpose:** The purpose of the [Translate + Revise](#Translate--Revise) phase is to **orally translate drafts of the [[story|Terminology#Story]] in smaller chunks**, [[slide|Terminology#Slide]] by [[slide|Terminology#Slide]]. This is also the place to learn and decide how to **render difficult words and names**. Also, **revisions** to the translation draft will be recorded here during and after the checks.
 
 **Preview:**
+<p align="center">
+<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/Phases/TranslateRevise.gif?raw=true" alt="Translate + Revise Phase" width="300"/>
+</p>
 
 ## Community Work
 **Short Summary:** The Community Work phase is for the consultant to add comments on the translation so that the translator can revise the draft made in the [Translate + Revise](#Translate--Revise) phase.
@@ -42,6 +48,9 @@ See `Phase.kt` in the Models directory for the full implementation of the Phase 
 **Purpose:** The purpose of the Community Work phase is to check that the story translation draft is very **meaningful** and expressed in the language in a way that is **natural** and **clear**.
 
 **Preview:**
+<p align="center">
+<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/Phases/CommunityWork.gif?raw=true" alt="Community Work Phase" width="300"/>
+</p>
 
 ## Whole Story
 ## Back Translation
@@ -52,6 +61,9 @@ See `Phase.kt` in the Models directory for the full implementation of the Phase 
 **Who it is meant for:** A local **consultant or accuracy checker** will hold the phone and facilitate the accuracy check.  The accuracy checker may request to have **one or more previously uninvolved local language speakers (ULSs)** to assist with back translations and answering comprehension and inference questions. One of the original story **translators** should also be available to make any necessary revisions.
 
 **Preview:**
+<p align="center">
+<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/Phases/AccuracyCheck.gif?raw=true" alt="Accuracy Check Phase" width="300"/>
+</p>
 
 ## Voice Studio
 **Short Summary:** The Voice Studio phase is to allow another translation for the [[story|Terminology#Story]] that is more refined, this typically entails using voices and adding additional sounds.
@@ -77,6 +89,10 @@ See `Phase.kt` in the Models directory for the full implementation of the Phase 
 **Purpose:** The purpose of the Finalize phase is to insert names to **complete the local credits [[slide|Terminology#Slide]], make final decisions about the new [[videos|Terminology#Video]] that will be created, and to create [[videos|Terminology#Video]]** for the various audiences with whom you will share the [[videos|Terminology#Video]].
 
 **Preview:**
+<p align="center">
+<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/Phases/Finalize.gif?raw=true" alt="Finalize Phase" width="300"/>
+</p>
+
 ## Share
 **Short Summary:** The Share phase allows the user to play and share the [[video|Terminology#Video]] from the Story Producer application.
 
@@ -85,3 +101,6 @@ See `Phase.kt` in the Models directory for the full implementation of the Phase 
 **Purpose:** The purpose of the Share phase is to **view** and **distribute** the [[videos|Terminology#Video]] to others in your language community, whether they are nearby or far away, whether via offline or online means.
 
 **Preview:**
+<p align="center">
+<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/Phases/Share.gif?raw=true" alt="Share Phase" width="300"/>
+</p>
