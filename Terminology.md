@@ -32,6 +32,9 @@
 ### Film Story
 > A **film story** is a [Story](#Story) that is strictly composed of video segments. It may appear that StoryProducer also uses images inside of a film story for things like credits, however, this is not true. These images are turned into videos as well during the video creation step. **Film stories** only allows the [XML Templates](#XML-Templates) format.
 
+### Video
+> A **video** is an exported (or created) Story. **Videos** are created from the Finalize phase and are the end result of a Story.
+
 ## Slide
 > A **slide** is an arbitrarily defined section of the [Story](#Story). Slides are used to split up the [Story](#Story) work into smaller pieces called **slides**. During the video creation process each of the these slides are concatenated together to form the entire [Story](#Story). **slides** are defined in the `project.xml` and are assigned a specific duration. A [Story](#Story) has a specified number of **slides**. For [image stories](#Image-Story) each slide has a corresponding `.jpeg` and `.txt` files. For [film stories](#Film-Story) there are no extra files. Instead, the film story uses the `.mp4` file and plays the specific section in the video as defined by the `project.xml`.
 
