@@ -15,8 +15,12 @@ The Espresso tests make a couple of assumptions about the state of the emulator/
 > There can be multiple cases here because Espresso will need to test: photos, videos, and bloom templates.
 4. Copy an .mp4 video file (the particular length or content doesn't matter) into the espresso resource directory (created in step #2).
 > The name of the .mp4 file needs to match the "nameOfSampleExportVideo" value defined in `app\src\androidTest\java\org\sil\storyproducer\androidtest\happypath\base\*Base` classes.
-5. Launch your emulator device (or connect a physical one via adb).
-6. Follow the **Command Line** or **Android Studio** testing instructions below.
+5. Update `app\src\androidTest\java\org\sil\storyproducer\androidtest\happypath\WorkspaceSetter.kt` INTERNAL_STORAGE_BUTTON_TEXT value
+> Android has different versions that change the Internal Storage name. Story Producer needs to be able to determine this value. To change it you need to determine what your device/API specific value is. Here is an example of how to find that.
+<img src="https://github.com/sil-cs/StoryProducer/blob/Wiki_v1/images/Testing/INTERNAL_STORAGE_BUTTON_TEXT.png" alt="Update internal storage button text" width="300"/>
+
+6. Launch your emulator device (or connect a physical one via adb).
+7. Follow the **Command Line** or **Android Studio** testing instructions below.
 
 ### Command Line (Optional)
 1. Run `./gradlew :app:assembleDebug :app:assembleDebugAndroidTest :app:installDebug :app:installDebugAndroidTest` from the root directory of the repository.
